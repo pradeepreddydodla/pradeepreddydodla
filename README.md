@@ -1,22 +1,26 @@
-<h2> Hi, I'm Pradeep <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> </h2>
+## Hi, I'm Pradeep Reddy Dodla
 
-<img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
+**Senior Software Engineer** building backend, cloud platform, and applied AI systems.
 
-[![Linkedin Badge](https://img.shields.io/badge/-pradeepreddydodla-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/pradeepreddydodla/)](https://www.linkedin.com/in/pradeepreddydodla/) 
-[![Gmail Badge](https://img.shields.io/badge/-reddypradeepdodla@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:reddypradeepdodla@gmail.com)](mailto:reddypradeepdodla@gmail.com)
+I work at **Oracle Cloud Infrastructure (OCI)**, building control-plane and data-plane services for first-party and third-party SaaS offerings. My work includes region onboarding automation, Kubernetes platform migration, and integrating Generative AI and AI agents into production engineering workflows.
 
-Hello Techies! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">  
-I am currently working as a Senior Software Engineer at Dow Jones. I have a Master's in Software Engineering from Vellore Institute of Technology and an MBA in Business Analytics from University of North Texas. I am more of a Business Enthusiast with never ending interest in ever growing technology. Please feel free to reach out to me with your business ideas and complex business problems. I am happy to help you build technical solutions to solve those problems.
+Previously, I was a Senior Software Engineer at **Dow Jones**, owning data products covering millions of companies and executives, and I progressed through multiple engineering roles at Oracle earlier in my career.
 
-## ⚡ Technologies
-Talk to me about
-- Front-end development using **HTML, CSS, Javascript, Bootstrap, and ReactJS**
-- Backend development using **Java and Python**
-- Database Management using **SQL and NoSQL**
-- Building scalable cloud solutions using **AWS and ORACLE Cloud**
-- Deployment tools and technologies
+### What I work on
 
-## About me 🤔
-- I Love ❤️ programming
-- 🎯 Portfolio site: [Portfolio](https://pradeepreddydodla.github.io)
-- 📫 How to reach me: reddypradeepdodla@gmail.com
+- Backend and platform engineering with Java, Spring Boot, Python, and microservices
+- Cloud-native systems on OCI and AWS, Kubernetes, and event-driven architecture
+- Applied AI: Generative AI integration, AI agents, MCP servers, and agent skills
+- Automation that reduces operational toil and improves reliability at scale
+
+### Education
+
+- MBA in Business Analytics, University of North Texas
+- MTech in Software Engineering, Vellore Institute of Technology
+
+### Connect
+
+- LinkedIn: https://www.linkedin.com/in/pradeepreddydodla/
+- Email: reddypradeepdodla@gmail.com
+
+I enjoy understanding real business problems and building practical technical solutions for them. Feel free to reach out.
