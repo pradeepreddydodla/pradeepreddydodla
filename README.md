@@ -16,7 +16,7 @@ Previously, I was a Senior Software Engineer at **Dow Jones**, owning data produ
 ### Education
 
 - MBA in Business Analytics, University of North Texas
-- MTech in Software Engineering, Vellore Institute of Technology
+- Master's in Software Engineering, Vellore Institute of Technology
 
 ### Connect
 
